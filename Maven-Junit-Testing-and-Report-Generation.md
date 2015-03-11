@@ -5,6 +5,7 @@ In this article we will see the below point:
 Below steps we will follow to achieve the same: 
 
 1) Create a sample Maven project in eclipse or any IDE.
+
 2) Add the latest JUnit dependency in the pom.
 	<dependency>
 		<groupId>junit</groupId>
@@ -12,8 +13,9 @@ Below steps we will follow to achieve the same:
 		<version>4.11</version>
 		<scope>test</scope>
 	</dependency>
+
 3) Created a class whose functionality will be tested via Junit.
-	package math;
+package math;
 public class Calculation {
 	public static int add(int a, int b) {
 		return a + b;
@@ -22,6 +24,7 @@ public class Calculation {
 		return a - b;
 	}
 }
+
 4) Created a JUnit test class to test the Calculation class.
 package math;
 import static org.junit.Assert.assertEquals;
@@ -63,9 +66,11 @@ public class MathTest{
 		assertEquals(sub, total);
 	}
 }
+
 5) Run the Maven test command. 
 Run As  Maven Test command will generate the file ‘math.MathTest.txt’ which will provide the test report in txt file.
 The test results will be shown in the console.
+
 6) Add dependency for maven plugin surefire to generate report in other formats.
 <reporting>
 		<plugins>
@@ -76,6 +81,7 @@ The test results will be shown in the console.
 			</plugin>
 		</plugins>
 	</reporting>
+
 6) The maven ‘site’ command to generate the Html and other information.
 The report will looks as below:
 
