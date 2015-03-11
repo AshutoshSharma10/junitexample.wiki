@@ -7,12 +7,12 @@ Below steps we will follow to achieve the same:
 1) Create a sample Maven project in eclipse or any IDE.
 
 2) Add the latest JUnit dependency in the pom. 
-	`<dependency>`
-		`<groupId>junit</groupId>`
-		`<artifactId>junit</artifactId>`
-		`<version>4.11</version>`
-		`<scope>test</scope>`
-	`</dependency>`
+	<dependency>
+		<groupId>junit</groupId>
+		<artifactId>junit</artifactId>
+	        <version>4.11</version>
+		<scope>test</scope>
+	</dependency>
 
 3) Created a class whose functionality will be tested via Junit.
 package math;
