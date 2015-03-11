@@ -6,7 +6,7 @@ Below steps we will follow to achieve the same:
 
 1) Create a sample Maven project in eclipse or any IDE.
 
-2) Add the latest JUnit dependency in the pom.
+2) Add the latest JUnit dependency in the pom. 
 	`<dependency>`
 		`<groupId>junit</groupId>`
 		`<artifactId>junit</artifactId>`
