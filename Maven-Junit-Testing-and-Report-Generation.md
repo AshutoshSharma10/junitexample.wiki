@@ -1,7 +1,9 @@
 In this article we will see the below point:
       Run Junit test case 
-      Generate Test Report
+      Generate Test Report  
+
 Below steps we will follow to achieve the same: 
+
 1) Create a sample Maven project in eclipse or any IDE.
 2) Add the latest JUnit dependency in the pom.
 	<dependency>
